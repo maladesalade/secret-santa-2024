@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://snxktr36atc6"]
+
+[ext_resource type="Texture2D" uid="uid://dgwjb6j8lwll1" path="res://assets/img/pebble/pebble_b.png" id="1_2rgw4"]
+[ext_resource type="Script" uid="uid://d2j1xfopldqc0" path="res://src/main/player/player.gd" id="1_4c5an"]
+
+[node name="Player" type="Sprite2D"]
+texture = ExtResource("1_2rgw4")
+hframes = 2
+vframes = 2
+script = ExtResource("1_4c5an")

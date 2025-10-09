@@ -1,0 +1,106 @@
+[gd_resource type="TileSet" load_steps=9 format=3 uid="uid://cu3rdkva3y3s6"]
+
+[ext_resource type="Texture2D" uid="uid://bax7x5y5agoko" path="res://assets/img/tileset/tileset_b.png" id="1_7talc"]
+[ext_resource type="Texture2D" uid="uid://x0bmyuuk638t" path="res://assets/img/tileset/tileset_y.png" id="2_f2e0o"]
+[ext_resource type="Texture2D" uid="uid://d0xm17nvmb5iq" path="res://assets/img/tileset/tileset_g.png" id="3_xo48k"]
+[ext_resource type="Texture2D" uid="uid://cdurw6o5hkt8n" path="res://assets/img/tileset/tileset_r.png" id="4_c7a43"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_a74dv"]
+texture = ExtResource("1_7talc")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+2:0/0/custom_data_0 = true
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+2:1/0/custom_data_0 = true
+3:1/0 = 0
+3:0/0 = 0
+3:2/0 = 0
+2:2/0 = 0
+2:2/0/custom_data_0 = true
+1:2/0 = 0
+0:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+2:3/0/custom_data_0 = true
+3:3/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_846q0"]
+texture = ExtResource("2_f2e0o")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+2:0/0/custom_data_0 = true
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+2:1/0/custom_data_0 = true
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+2:2/0/custom_data_0 = true
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+2:3/0/custom_data_0 = true
+3:3/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fgkpy"]
+texture = ExtResource("3_xo48k")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+2:0/0/custom_data_0 = true
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+2:1/0/custom_data_0 = true
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+2:2/0/custom_data_0 = true
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+2:3/0/custom_data_0 = true
+3:3/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3gjpl"]
+texture = ExtResource("4_c7a43")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+2:0/0/custom_data_0 = true
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+2:1/0/custom_data_0 = true
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+2:2/0/custom_data_0 = true
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+2:3/0/custom_data_0 = true
+3:3/0 = 0
+
+[resource]
+custom_data_layer_0/name = "solid"
+custom_data_layer_0/type = 1
+sources/0 = SubResource("TileSetAtlasSource_a74dv")
+sources/1 = SubResource("TileSetAtlasSource_846q0")
+sources/2 = SubResource("TileSetAtlasSource_fgkpy")
+sources/3 = SubResource("TileSetAtlasSource_3gjpl")

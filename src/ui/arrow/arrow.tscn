@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://dq8vbd1akjxax"]
+
+[ext_resource type="Script" uid="uid://6n8b3lwsy2k3" path="res://src/ui/arrow/arrow.gd" id="1_5kcsf"]
+[ext_resource type="Texture2D" uid="uid://dgn3ys8i06xl8" path="res://assets/img/ui/arrow.png" id="1_iuxnh"]
+
+[node name="Arrow" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_5kcsf")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+texture = ExtResource("1_iuxnh")
+
+[connection signal="visibility_changed" from="." to="." method="_on_visibility_changed"]

@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://dk0vpr6yf12tl"]
+
+[ext_resource type="TileSet" uid="uid://cu3rdkva3y3s6" path="res://assets/res/tileset.tres" id="1_hf6ki"]
+[ext_resource type="Script" uid="uid://qm700iohpmmp" path="res://src/main/map/map.gd" id="1_odytr"]
+
+[node name="Map" type="TileMapLayer"]
+tile_set = ExtResource("1_hf6ki")
+script = ExtResource("1_odytr")

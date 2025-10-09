@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://c3j67dshgn6wk"]
+
+[ext_resource type="PackedScene" uid="uid://10khtjf1kfdi" path="res://src/ui/textbox/textbox.tscn" id="1_g3uat"]
+
+[node name="Textbox" instance=ExtResource("1_g3uat")]
+texts = Array[String](["Dear Pebby,", "While John Lemon was delivering this year's Secret Santa gifts,", "A strong wind blew them away from his sleigh.", "Now he needs you to find all 16 presents", "So everyone can receive their christmas gifts."])
+next = "res://src/main/main.tscn"
